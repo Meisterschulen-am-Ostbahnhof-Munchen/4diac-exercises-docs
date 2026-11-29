@@ -1,6 +1,6 @@
-# Uebung_149d: Übung zu SIZE: zwischen ETP (4000 Byte) und TP (1000 Byte) umschalten
+# Uebung_149d: Exercise on SIZE: switch between ETP (4000 bytes) and TP (1000 bytes)
 
-This article describes the 4diac IDE sub-application Uebung_149d (Übung zu SIZE: zwischen ETP (4000 Byte) und TP (1000 Byte) umschalten).
+This article describes the 4diac IDE sub-application Uebung_149d (Exercise on SIZE: switch between ETP (4000 bytes) and TP (1000 bytes)).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_149d (Übung zu SIZE
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu SIZE: zwischen ETP (4000 Byte) und TP (1000 Byte) umschalten**
+The main objective of this exercise is to implement the following requirement: **Exercise on SIZE: switch between ETP (4000 bytes) and TP (1000 bytes)**
 
 -----
 
@@ -54,11 +54,11 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- SIZE: zwischen ETP (4000 Byte) und TP (1000 Byte) umschalten, PGN PropA2 0x1EF00
-- install mit 4000 Byte. I2 Klick schaltet um: 1000 Byte (TP), dann wieder 4000 Byte (ETP).
-- I1 Klick sendet. Der Stack wählt TP oder ETP selbst nach der Länge.
-- Partner wie Übung 149 (Filter LOGIBUS_ADD/LOGIBUS_FLT). Empfänger: Übung 149b, Watch u16DaSize (1000 bzw. 4000).
-- Firmware ab LOGIBUS 24534469 auf BEIDEN Geräten.
+- SIZE: switch between ETP (4000 bytes) and TP (1000 bytes), PGN PropA2 0x1EF00
+- install with 4000 bytes. An I2 click switches: 1000 bytes (TP), then 4000 bytes (ETP) again.
+- An I1 click sends. The stack chooses TP or ETP by itself according to the length.
+- Partner as in exercise 149 (filter LOGIBUS_ADD/LOGIBUS_FLT). Receiver: exercise 149b, watch u16DaSize (1000 or 4000).
+- Firmware from LOGIBUS 24534469 on BOTH devices.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

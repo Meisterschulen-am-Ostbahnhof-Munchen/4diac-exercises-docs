@@ -1,6 +1,6 @@
-# Uebung_159_AX: Übung zu FsServer: eigener File Server im logiBUS (Gerät B)
+# Uebung_159_AX: Exercise on FsServer: own file server in the logiBUS (device B)
 
-This article describes the 4diac IDE sub-application Uebung_159_AX (Übung zu FsServer: eigener File Server im logiBUS (Gerät B)).
+This article describes the 4diac IDE sub-application Uebung_159_AX (Exercise on FsServer: own file server in the logiBUS (device B)).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_159_AX (Übung zu Fs
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsServer: eigener File Server im logiBUS (Gerät B)**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsServer: own file server in the logiBUS (device B)**
 
 -----
 
@@ -32,13 +32,13 @@ The exercise consists of the sub-application Uebung_159_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Eigener File Server im logiBUS (FsServer), Gerät B. Gegenstück: Übung 159b auf Gerät A.
-- Einschalten: PART_13_FS = 1 in /data/functionalities.ini, dann Neustart. Optional PART_13_FS_QUOTA_KB (1024) und PART_13_FS_BUS_SHARE (50).
-- Volume \\LOGIBUS\ = /data/fs. Server-CF: NAME-Funktion 61, Herstellercode 1116, Adresse 0xF9.
-- Q1 an = Server läuft (bRunning). Q2 schaltet bei jeder Datei um, die ein Client geschrieben hat (IND).
-- Der Server läuft in der Firmware, auch ohne diesen Baustein. CHG kommt von selbst, wenn sich bRunning, u8Clients oder u8OpenFiles ändert. REQ liest den Status einmal nach INITO und nach jedem IND (u32UsedKB).
-- Watch: bei IND sPath (z. B. /data/fs/IMPORT/test.txt) und u16Lost; nach CNF/CHG u8Clients (1, solange A arbeitet), u8OpenFiles, u32UsedKB, u32QuotaKB.
-- Nur ein FsServer pro Gerät.
+- Own file server in the logiBUS (FsServer), device B. Counterpart: exercise 159b on device A.
+- Enable: PART_13_FS = 1 in /data/functionalities.ini, then restart. Optional PART_13_FS_QUOTA_KB (1024) and PART_13_FS_BUS_SHARE (50).
+- Volume \\LOGIBUS\ = /data/fs. Server CF: NAME function 61, manufacturer code 1116, address 0xF9.
+- Q1 on = server is running (bRunning). Q2 toggles for every file a client has written (IND).
+- The server runs in the firmware, even without this block. CHG comes by itself when bRunning, u8Clients or u8OpenFiles change. REQ reads the status once after INITO and after every IND (u32UsedKB).
+- Watch: on IND sPath (e.g. /data/fs/IMPORT/test.txt) and u16Lost; after CNF/CHG u8Clients (1 while A is working), u8OpenFiles, u32UsedKB, u32QuotaKB.
+- Only one FsServer per device.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

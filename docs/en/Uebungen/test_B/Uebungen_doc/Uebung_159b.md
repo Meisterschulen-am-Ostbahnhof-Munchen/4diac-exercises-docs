@@ -1,6 +1,6 @@
-# Uebung_159b: Übung zu FsServer: Datei zum logiBUS-File-Server schicken (Gerät A)
+# Uebung_159b: Exercise on FsServer: send a file to the logiBUS file server (device A)
 
-This article describes the 4diac IDE sub-application Uebung_159b (Übung zu FsServer: Datei zum logiBUS-File-Server schicken (Gerät A)).
+This article describes the 4diac IDE sub-application Uebung_159b (Exercise on FsServer: send a file to the logiBUS file server (device A)).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_159b (Übung zu FsSe
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsServer: Datei zum logiBUS-File-Server schicken (Gerät A)**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsServer: send a file to the logiBUS file server (device A)**
 
 -----
 
@@ -59,11 +59,11 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Datei zum logiBUS-File-Server schicken (FsPut, FsDir, FsGet), Gerät A. Gegenstück: Übung 159 auf Gerät B.
-- NmGetCfInfo filtert auf NAME-Funktion 61 UND Herstellercode 1116 (FS_ADD_LOGIBUS/FS_FLT_LOGIBUS), sonst käme der File Server des Terminals.
-- I1 Klick (nur mit Server): FS_LOKAL nach \\LOGIBUS\IMPORT\test.txt, Ordner listen, Datei nach FS_LOKAL_ZURUECK zurückholen, Bytes vergleichen. Q1 an = gleich.
-- Pfade am Server immer mit Volume: B hat ohne Stick kein Primary Volume, relative Pfade gehen ins Leere. FS_LOKAL muss es geben (Übung 156b).
-- Watch: Liste.asName/u16Count, Hochladen.u32Bytes, Zurueckholen.u32Bytes; bei ERR s16Status und u16FsError (8 = Quota voll).
+- Send a file to the logiBUS file server (FsPut, FsDir, FsGet), device A. Counterpart: exercise 159 on device B.
+- NmGetCfInfo filters on NAME function 61 AND manufacturer code 1116 (FS_ADD_LOGIBUS/FS_FLT_LOGIBUS), otherwise the file server of the terminal would answer.
+- I1 click (only with a server): FS_LOKAL to \\LOGIBUS\IMPORT\test.txt, list the folder, fetch the file back to FS_LOKAL_ZURUECK, compare bytes. Q1 on = equal.
+- Paths on the server always with a volume: B has no primary volume without a stick, relative paths lead nowhere. FS_LOKAL must exist (exercise 156b).
+- Watch: Liste.asName/u16Count, Hochladen.u32Bytes, Zurueckholen.u32Bytes; on ERR s16Status and u16FsError (8 = quota full).
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

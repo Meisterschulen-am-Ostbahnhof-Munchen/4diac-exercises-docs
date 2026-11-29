@@ -1,6 +1,6 @@
-# Uebung_167_AX: Übung zu WIFI_STA: mit einem WLAN verbinden
+# Uebung_167_AX: Exercise on WIFI_STA: connect to a WiFi
 
-This article describes the 4diac IDE sub-application Uebung_167_AX (Übung zu WIFI_STA: mit einem WLAN verbinden).
+This article describes the 4diac IDE sub-application Uebung_167_AX (Exercise on WIFI_STA: connect to a WiFi).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_167_AX (Übung zu WI
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu WIFI_STA: mit einem WLAN verbinden**
+The main objective of this exercise is to implement the following requirement: **Exercise on WIFI_STA: connect to a WiFi**
 
 -----
 
@@ -44,14 +44,14 @@ The exercise consists of the sub-application Uebung_167_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Mit einem WLAN verbinden (WIFI_STA, WIFI_MODE, logiBUS_wifi).
-- Vorher SSID und Password am Baustein Station auf das eigene Netz setzen.
-- I1 Klick: WIFI_MODE schaltet auf Mode 3 (AP + Station, der Access Point bleibt), dann CONNECT. Q1 an = verbunden und IP erhalten.
-- Wiederverbinden läuft endlos (Pause 5 s bis 60 s). I2 Klick: DISCONNECT, danach verbindet die Station nicht mehr von selbst.
-- QO = TRUE bei CNF heißt nur: Auftrag angenommen. Ob die Verbindung steht, melden erst IND, Connected und IP.
-- CONNECT braucht Mode 1 oder 3. Bei Mode 0 oder 2 zeigt STATUS 'station off'.
-- Watch: STATUS (auch Abbruchgrund), IP. Save = TRUE merkt SSID und Passwort in /data/wlan.ini.
-- Achtung: Ein Moduswechsel oder DISCONNECT schneidet eine IDE-Verbindung ab, die über dasselbe WLAN läuft.
+- Connect to a WiFi (WIFI_STA, WIFI_MODE, logiBUS_wifi).
+- First set SSID and Password at the Station block to your own network.
+- I1 click: WIFI_MODE switches to mode 3 (AP + station, the access point stays), then CONNECT. Q1 on = connected and IP received.
+- Reconnecting runs endlessly (pause 5 s to 60 s). I2 click: DISCONNECT, afterwards the station no longer connects by itself.
+- QO = TRUE at CNF only means: request accepted. Whether the connection is up is only reported by IND, Connected and IP.
+- CONNECT needs mode 1 or 3. With mode 0 or 2, STATUS shows 'station off'.
+- Watch: STATUS (also the reason for an abort), IP. Save = TRUE stores SSID and password in /data/wlan.ini.
+- Caution: A mode change or DISCONNECT cuts off an IDE connection that runs over the same WiFi.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

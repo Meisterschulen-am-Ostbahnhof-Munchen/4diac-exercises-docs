@@ -1,6 +1,6 @@
-# Uebung_149_AX: Übung zu ETP senden (PGN 0x1EF00, 4000 Byte an das andere logiBUS)
+# Uebung_149_AX: Exercise on sending ETP (PGN 0x1EF00, 4000 bytes to the other logiBUS)
 
-This article describes the 4diac IDE sub-application Uebung_149_AX (Übung zu ETP senden (PGN 0x1EF00, 4000 Byte an das andere logiBUS)).
+This article describes the 4diac IDE sub-application Uebung_149_AX (Exercise on sending ETP (PGN 0x1EF00, 4000 bytes to the other logiBUS)).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_149_AX (Übung zu ET
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu ETP senden (PGN 0x1EF00, 4000 Byte an das andere logiBUS)**
+The main objective of this exercise is to implement the following requirement: **Exercise on sending ETP (PGN 0x1EF00, 4000 bytes to the other logiBUS)**
 
 -----
 
@@ -45,12 +45,12 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- ETP senden: PGN PropA2 0x1EF00, 4000 Byte an das andere logiBUS
-- Mehr als 1785 Byte gehen per ETP (Extended Transport Protocol). Das geht nur an EINEN Empfänger, nicht global.
-- Partner: NmGetCfInfo mit network + Filter LOGIBUS_ADD/LOGIBUS_FLT (Hersteller 1116, Funktion 128).
-- I1 Klick sendet: Text ETP-Test 4000 Byte, dann 16#00, Rest 16#FF. Den Stack wählt TP oder ETP selbst.
-- Gegenstück: Übung 149b (oder 149c mit zu kleinem Puffer). Nicht 0x1F000-0x1FFFF: das ist Fast Packet.
-- Firmware ab LOGIBUS 24534469 auf BEIDEN Geräten.
+- Send ETP: PGN PropA2 0x1EF00, 4000 bytes to the other logiBUS
+- More than 1785 bytes go via ETP (Extended Transport Protocol). This only works to ONE receiver, not globally.
+- Partner: NmGetCfInfo with network + filter LOGIBUS_ADD/LOGIBUS_FLT (manufacturer 1116, function 128).
+- An I1 click sends: text ETP-Test 4000 Byte, then 16#00, the rest 16#FF. The stack chooses TP or ETP by itself.
+- Counterpart: exercise 149b (or 149c with a buffer that is too small). Not 0x1F000-0x1FFFF: that is Fast Packet.
+- Firmware from LOGIBUS 24534469 on BOTH devices.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

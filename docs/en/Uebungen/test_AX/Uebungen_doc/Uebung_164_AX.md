@@ -1,6 +1,6 @@
-# Uebung_164_AX: Übung zu WIFI_STATUS: WLAN-Zustand anzeigen
+# Uebung_164_AX: Exercise on WIFI_STATUS: show the WiFi state
 
-This article describes the 4diac IDE sub-application Uebung_164_AX (Übung zu WIFI_STATUS: WLAN-Zustand anzeigen).
+This article describes the 4diac IDE sub-application Uebung_164_AX (Exercise on WIFI_STATUS: show the WiFi state).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_164_AX (Übung zu WI
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu WIFI_STATUS: WLAN-Zustand anzeigen**
+The main objective of this exercise is to implement the following requirement: **Exercise on WIFI_STATUS: show the WiFi state**
 
 -----
 
@@ -39,11 +39,11 @@ The exercise consists of the sub-application Uebung_164_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- WLAN-Zustand anzeigen (WIFI_STATUS, logiBUS_wifi).
-- IND bei jeder Änderung von Modus, Station, IP, AP-Clients oder Scan. I1 Klick: REQ liest den Stand neu.
-- Q1 an = Station verbunden (StaConnected). Q2 an = mindestens ein Gerät am Access Point (ApClients > 0).
-- Watch: Mode (0 aus, 1 STA, 2 AP, 3 APSTA), SSID, IP, RSSI (dBm), ApClients, ApIP.
-- Weiter: 165 Netze suchen, 166 eigener Access Point, 167 mit einem WLAN verbinden.
+- Show the WiFi state (WIFI_STATUS, logiBUS_wifi).
+- IND on every change of mode, station, IP, AP clients or scan. I1 click: REQ reads the state again.
+- Q1 on = station connected (StaConnected). Q2 on = at least one device at the access point (ApClients > 0).
+- Watch: Mode (0 off, 1 STA, 2 AP, 3 APSTA), SSID, IP, RSSI (dBm), ApClients, ApIP.
+- Next: 165 search networks, 166 own access point, 167 connect to a WiFi.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

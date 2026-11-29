@@ -1,6 +1,6 @@
-# Uebung_149b: Übung zu ETP empfangen (PGN 0x1EF00, 4000 Byte), Anzeige im Watch
+# Uebung_149b: Exercise on receiving ETP (PGN 0x1EF00, 4000 bytes), display in the watch
 
-This article describes the 4diac IDE sub-application Uebung_149b (Übung zu ETP empfangen (PGN 0x1EF00, 4000 Byte), Anzeige im Watch).
+This article describes the 4diac IDE sub-application Uebung_149b (Exercise on receiving ETP (PGN 0x1EF00, 4000 bytes), display in the watch).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_149b (Übung zu ETP 
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu ETP empfangen (PGN 0x1EF00, 4000 Byte), Anzeige im Watch**
+The main objective of this exercise is to implement the following requirement: **Exercise on receiving ETP (PGN 0x1EF00, 4000 bytes), display in the watch**
 
 -----
 
@@ -39,11 +39,11 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- ETP empfangen: PGN PropA2 0x1EF00, 4000 Byte vom anderen logiBUS (Übung 149 oder 149d)
-- Mehr als 1785 Byte gehen per ETP (Extended Transport Protocol), nur an einen Empfänger.
-- Partner: NmGetCfInfo mit network + Filter LOGIBUS_ADD/LOGIBUS_FLT. Puffer 4000 Byte.
+- Receive ETP: PGN PropA2 0x1EF00, 4000 bytes from the other logiBUS (exercise 149 or 149d)
+- More than 1785 bytes go via ETP (Extended Transport Protocol), to a single receiver only.
+- Partner: NmGetCfInfo with network + filter LOGIBUS_ADD/LOGIBUS_FLT. Buffer 4000 bytes.
 - Watch: u16DaSize = 4000, OVERFLOW = FALSE, Text = ETP-Test 4000 Byte.
-- Firmware ab LOGIBUS 24534469 auf BEIDEN Geräten.
+- Firmware from LOGIBUS 24534469 on BOTH devices.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

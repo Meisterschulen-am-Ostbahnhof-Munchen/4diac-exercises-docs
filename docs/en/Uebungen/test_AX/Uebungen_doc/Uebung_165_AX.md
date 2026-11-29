@@ -1,6 +1,6 @@
-# Uebung_165_AX: Übung zu WIFI_SCAN: WLAN-Netze suchen
+# Uebung_165_AX: Exercise on WIFI_SCAN: search WiFi networks
 
-This article describes the 4diac IDE sub-application Uebung_165_AX (Übung zu WIFI_SCAN: WLAN-Netze suchen).
+This article describes the 4diac IDE sub-application Uebung_165_AX (Exercise on WIFI_SCAN: search WiFi networks).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_165_AX (Übung zu WI
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu WIFI_SCAN: WLAN-Netze suchen**
+The main objective of this exercise is to implement the following requirement: **Exercise on WIFI_SCAN: search WiFi networks**
 
 -----
 
@@ -45,11 +45,11 @@ The exercise consists of the sub-application Uebung_165_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- WLAN-Netze suchen (WIFI_SCAN, logiBUS_wifi).
-- I1 Klick: REQ startet den Scan, CNF meldet 'scan started'. Ist der Scan fertig, kommt IND mit Count und dem stärksten Netz.
-- Q1 an = mindestens ein Netz gefunden.
-- I2 Klick: nächster Treffer (Index 1, 2, ...). I3 Klick: zurück auf Index 0 (stärkstes Netz). GET antwortet mit CNF.
-- Watch: Count, SSID, RSSI (dBm), Channel, Auth (wifi_auth_mode_t, 0 = offen).
+- Search WiFi networks (WIFI_SCAN, logiBUS_wifi).
+- I1 click: REQ starts the scan, CNF reports 'scan started'. When the scan is finished, IND comes with Count and the strongest network.
+- Q1 on = at least one network found.
+- I2 click: next hit (index 1, 2, ...). I3 click: back to index 0 (strongest network). GET answers with CNF.
+- Watch: Count, SSID, RSSI (dBm), Channel, Auth (wifi_auth_mode_t, 0 = open).
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

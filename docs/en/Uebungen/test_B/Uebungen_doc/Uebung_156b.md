@@ -1,6 +1,6 @@
-# Uebung_156b: Übung zu FsGet/FsPut: Datei vom File Server holen und als Kopie zurückschreiben
+# Uebung_156b: Exercise on FsGet/FsPut: fetch a file from the file server and write it back as a copy
 
-This article describes the 4diac IDE sub-application Uebung_156b (Übung zu FsGet/FsPut: Datei vom File Server holen und als Kopie zurückschreiben).
+This article describes the 4diac IDE sub-application Uebung_156b (Exercise on FsGet/FsPut: fetch a file from the file server and write it back as a copy).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_156b (Übung zu FsGe
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsGet/FsPut: Datei vom File Server holen und als Kopie zurückschreiben**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsGet/FsPut: fetch a file from the file server and write it back as a copy**
 
 -----
 
@@ -50,10 +50,10 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- File Server: Datei holen und als Kopie zurückschreiben (FsGet, FsPut)
-- NmGetCfInfo (network, Filter FS_ADD/FS_FLT = NAME-Funktion 61) meldet den File Server, z. B. CCI 1200 mit USB-Stick.
-- I1 Klick (nur mit Server): FS_DATEI nach FS_LOKAL (/data/fs/) holen, dann als FS_DATEI_2 zurückschreiben. Q1 an = fertig, Q1 aus = Fehler.
-- Watch: u32Bytes (PROG beim Holen), bei ERR s16Status und u16FsError. FS_DATEI muss es geben, z. B. aus Übung 156.
+- File server: fetch a file and write it back as a copy (FsGet, FsPut)
+- NmGetCfInfo (network, filter FS_ADD/FS_FLT = NAME function 61) reports the file server, e.g. CCI 1200 with a USB stick.
+- I1 click (only with a server): fetch FS_DATEI to FS_LOKAL (/data/fs/), then write it back as FS_DATEI_2. Q1 on = done, Q1 off = error.
+- Watch: u32Bytes (PROG while fetching), on ERR s16Status and u16FsError. FS_DATEI must exist, e.g. from exercise 156.
 - Paths: FS_DATEI has no volume (`logibus_test.txt`, current directory of the file server). Missing directories under `/data/` are created by FsGet itself.
 
 Note: On hardware only FsGet has been tested so far (CCI 1200 with USB stick, 2026-11-26, 24 bytes). FsPut and the complete sequence of this exercise are not tested yet, the behavior is to be read as expected.

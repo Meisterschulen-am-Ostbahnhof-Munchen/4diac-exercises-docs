@@ -1,6 +1,6 @@
-# Uebung_156: Übung zu FsWrite/FsRead: kleine Datei auf den File Server schreiben und zurücklesen
+# Uebung_156: Exercise on FsWrite/FsRead: write a small file to the file server and read it back
 
-This article describes the 4diac IDE sub-application Uebung_156 (Übung zu FsWrite/FsRead: kleine Datei auf den File Server schreiben und zurücklesen).
+This article describes the 4diac IDE sub-application Uebung_156 (Exercise on FsWrite/FsRead: write a small file to the file server and read it back).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_156 (Übung zu FsWri
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsWrite/FsRead: kleine Datei auf den File Server schreiben und zurücklesen**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsWrite/FsRead: write a small file to the file server and read it back**
 
 -----
 
@@ -58,12 +58,12 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- File Server: Datei schreiben und zurücklesen (FsWrite, FsRead)
-- NmGetCfInfo (network, Filter FS_ADD/FS_FLT = NAME-Funktion 61) meldet den File Server, z. B. CCI 1200 mit USB-Stick.
-- I1 Klick (nur mit Server): FS_TEXT nach FS_DATEI schreiben, danach zurücklesen und vergleichen. Q1 an = gleich, Q1 aus = Fehler.
+- File server: write a file and read it back (FsWrite, FsRead)
+- NmGetCfInfo (network, filter FS_ADD/FS_FLT = NAME function 61) reports the file server, e.g. CCI 1200 with a USB stick.
+- I1 click (only with a server): write FS_TEXT to FS_DATEI, then read it back and compare. Q1 on = equal, Q1 off = error.
 - Watch on ERR: Schreiben/Lesen.s16Status and .u16FsError (ISO 11783-13 B.9, from 6400 client). FS_DATEI without a volume ends up in the current directory of the file server (CCI 1200: USB stick).
 - Paths: The CCI 1200 has no fixed volume `\\USB\`, a stick is named after its FAT serial number. So FS_DATEI holds a path without a volume (`logibus_test.txt`).
-- Weiter: Übung 156b (FsGet/FsPut über eine lokale Datei).
+- Next: exercise 156b (FsGet/FsPut via a local file).
 
 Note: Tested on hardware on the CCI 1200 with a USB stick (2026-11-26): FsWrite and FsRead passed. Q1 turns on when the text read back is equal.
 
