@@ -1,6 +1,6 @@
-# Uebung_154b_AX: Stoßfreie Hand/Auto-Umschaltung CTRL_PID_AR, realer Aufbau Pumpe + …
+# Uebung_154b_AX: Bumpless manual/auto switching CTRL_PID_AR, real setup pump + flow meter
 
-This article describes the 4diac IDE sub-application Uebung_154b_AX (Stoßfreie Hand/Auto-Umschaltung CTRL_PID_AR, realer Aufbau Pumpe + Durchflussmesser).
+This article describes the 4diac IDE sub-application Uebung_154b_AX (Bumpless manual/auto switching CTRL_PID_AR, real setup pump + flow meter).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_154b_AX (Stoßfreie 
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Stoßfreie Hand/Auto-Umschaltung CTRL_PID_AR, realer Aufbau Pumpe + Durchflussmesser**
+The main objective of this exercise is to implement the following requirement: **Bumpless manual/auto switching CTRL_PID_AR, real setup pump + flow meter**
 
 -----
 
@@ -104,14 +104,14 @@ The exercise consists of the sub-application Uebung_154b_AX.SUB, which uses the 
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Test stoßfreie Hand/Auto-Umschaltung (CTRL_PID_AR, OSCAT-Fix #385)
-- Aufbau wie Übung 153: Durchflussmesser an I3, Pumpe an Q1. I1 = Takt starten, I2 = Takt stoppen.
-- I4 = Hand/Auto (Start: Auto), I5 = RST Integrator, I6 = Pumpe sperren (PWM 0, Regler läuft weiter).
-- Handwert M_I: Stufe 4 = 3273.6 (40 %); I7 +10 %, I8 -10 %. Watch: Y.IN, ACT_ANZEIGE.IN (Istwert), DIFF.IN, LIM.IN.
-- (1) I4 Hand: Y = M_I. I4 Auto: Y springt nicht, regelt von M_I aus weiter.
-- (2) Start in Auto: Y beginnt bei KP*DIFF (KP*DIFF), läuft nicht erst bis LH hoch.
-- (3) Gegenprobe: in Auto I5 drücken -> Integrator 0, Y springt auf KP*DIFF.
-- (4) Windup: I6 sperren -> Istwert fällt, Y läuft bis LH (8184), LIM = TRUE. Lösung im Projekt: RST bei steigender Freigabe.
+- Test of bumpless manual/auto switching (CTRL_PID_AR, OSCAT fix #385)
+- Setup as in exercise 153: flow meter at I3, pump at Q1. I1 = start clock, I2 = stop clock.
+- I4 = manual/auto (start: auto), I5 = RST integrator, I6 = block pump (PWM 0, controller keeps running).
+- Manual value M_I: step 4 = 3273.6 (40 %); I7 +10 %, I8 -10 %. Watch: Y.IN, ACT_ANZEIGE.IN (actual value), DIFF.IN, LIM.IN.
+- (1) I4 manual: Y = M_I. I4 auto: Y does not jump, the control continues from M_I.
+- (2) Start in auto: Y starts at KP*DIFF (KP*DIFF), it does not first ramp up to LH.
+- (3) Counter-check: press I5 in auto -> integrator 0, Y jumps to KP*DIFF.
+- (4) Windup: block with I6 -> actual value falls, Y runs up to LH (8184), LIM = TRUE. Solution in the project: RST on rising enable.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

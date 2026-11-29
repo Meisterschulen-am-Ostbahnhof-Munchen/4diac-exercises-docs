@@ -1,6 +1,6 @@
-# Uebung_168_AX: Übung zu TPMS_SENSOR: ein Reifendrucksensor
+# Uebung_168_AX: Exercise on TPMS_SENSOR: one tire pressure sensor
 
-This article describes the 4diac IDE sub-application Uebung_168_AX (Übung zu TPMS_SENSOR: ein Reifendrucksensor).
+This article describes the 4diac IDE sub-application Uebung_168_AX (Exercise on TPMS_SENSOR: one tire pressure sensor).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_168_AX (Übung zu TP
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu TPMS_SENSOR: ein Reifendrucksensor**
+The main objective of this exercise is to implement the following requirement: **Exercise on TPMS_SENSOR: one tire pressure sensor**
 
 -----
 
@@ -46,13 +46,13 @@ The exercise consists of the sub-application Uebung_168_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Ein Reifendrucksensor (TPMS_SENSOR, BLE_MODE, logiBUS_tpms).
-- BLE_MODE schaltet nach INITO das BLE an. TPMS_SENSOR hört auf den Sensor mit der ID vom Aufkleber (hier 215338).
-- IND bei jedem Paket des Sensors. E_CYCLE fragt alle 5 s mit REQ nach, damit Age auch ohne Paket weiterläuft.
-- Druck_bar.OUT = Druck in bar (Pressure in Pa / 100000). Watch: Temp (°C), Battery (%), RSSI (dBm), Age.
-- Q1 an = Alarm: Leak gemeldet oder seit über 60 s kein Paket (verloren). Nicht kürzer als 60 s, Pausen von 40-50 s sind normal.
-- Q2 an = BLE scannt. Watch STATUS an Ble und Sensor, dort stehen z. B. 'no license' oder 'BLE is off'.
-- Weiter: 169 vier Räder, 176 Sensor anlernen.
+- One tire pressure sensor (TPMS_SENSOR, BLE_MODE, logiBUS_tpms).
+- BLE_MODE switches BLE on after INITO. TPMS_SENSOR listens to the sensor with the ID from the sticker (here 215338).
+- IND with every packet of the sensor. E_CYCLE asks with REQ every 5 s so that Age keeps running even without a packet.
+- Druck_bar.OUT = pressure in bar (Pressure in Pa / 100000). Watch: Temp (°C), Battery (%), RSSI (dBm), Age.
+- Q1 on = alarm: Leak reported or no packet for more than 60 s (lost). Not shorter than 60 s, pauses of 40-50 s are normal.
+- Q2 on = BLE is scanning. Watch STATUS at Ble and Sensor, it shows e.g. 'no license' or 'BLE is off'.
+- Next: 169 four wheels, 176 learn a sensor.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

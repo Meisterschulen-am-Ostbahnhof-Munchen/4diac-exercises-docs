@@ -1,6 +1,6 @@
-# Uebung_169: Übung zu TPMS_SENSOR: vier Räder mit Sammelalarm
+# Uebung_169: Exercise on TPMS_SENSOR: four wheels with collective alarm
 
-This article describes the 4diac IDE sub-application Uebung_169 (Übung zu TPMS_SENSOR: vier Räder mit Sammelalarm).
+This article describes the 4diac IDE sub-application Uebung_169 (Exercise on TPMS_SENSOR: four wheels with collective alarm).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_169 (Übung zu TPMS_
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu TPMS_SENSOR: vier Räder mit Sammelalarm**
+The main objective of this exercise is to implement the following requirement: **Exercise on TPMS_SENSOR: four wheels with collective alarm**
 
 -----
 
@@ -72,10 +72,10 @@ The exercise consists of the sub-application Uebung_169.SUB, which uses the foll
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Vier Räder (TPMS_SENSOR, logiBUS_tpms). Wie Übung 168, aber mit vier Sensoren.
-- Die erste Ziffer der ID ist die Radposition: 1 = vorn links (215338), 2 = vorn rechts (215426), 3 = hinten links (31530B), 4 = hinten rechts (415BB3).
-- Pro Rad: Druck_bar_n.OUT = Druck in bar, Alarm_n.OUT = Leak oder seit über 60 s kein Paket.
-- Q1 an = Sammelalarm, mindestens ein Rad meldet Alarm. Q2 an = BLE scannt. E_CYCLE fragt alle 5 s alle vier Sensoren ab.
+- Four wheels (TPMS_SENSOR, logiBUS_tpms). Like exercise 168, but with four sensors.
+- The first digit of the ID is the wheel position: 1 = front left (215338), 2 = front right (215426), 3 = rear left (31530B), 4 = rear right (415BB3).
+- Per wheel: Druck_bar_n.OUT = pressure in bar, Alarm_n.OUT = Leak or no packet for more than 60 s.
+- Q1 on = collective alarm, at least one wheel reports an alarm. Q2 on = BLE is scanning. E_CYCLE asks all four sensors every 5 s.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

@@ -1,6 +1,6 @@
-# Uebung_158_AX: Übung zu FsMkDir/FsMove/FsDelete: Ordner anlegen, umbenennen, kopieren, löschen
+# Uebung_158_AX: Exercise on FsMkDir/FsMove/FsDelete: create, rename, copy and delete a folder
 
-This article describes the 4diac IDE sub-application Uebung_158_AX (Übung zu FsMkDir/FsMove/FsDelete: Ordner anlegen, umbenennen, kopieren, löschen).
+This article describes the 4diac IDE sub-application Uebung_158_AX (Exercise on FsMkDir/FsMove/FsDelete: create, rename, copy and delete a folder).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_158_AX (Übung zu Fs
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsMkDir/FsMove/FsDelete: Ordner anlegen, umbenennen, kopieren, löschen**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsMkDir/FsMove/FsDelete: create, rename, copy and delete a folder**
 
 -----
 
@@ -77,11 +77,11 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- File Server: Ordner anlegen, Datei umbenennen und kopieren, aufräumen (FsMkDir, FsPut, FsMove, FsDir, FsDelete)
-- NmGetCfInfo (network, Filter FS_ADD/FS_FLT = NAME-Funktion 61) meldet den File Server, z. B. CCI 1200 mit USB-Stick.
-- I1 Klick (nur mit Server): 1. FS_ORDNER anlegen, 2. FS_LOKAL nach a.txt, 3. a.txt in b.txt umbenennen, 4. b.txt nach c.txt kopieren, 5. Ordner listen, 6. Ordner löschen.
-- Jeder Schritt startet nur nach CNF des vorigen. Bei ERR bleibt die Kette stehen: Q1 aus, s16Status und u16FsError des Schritts im Watch. I2 Klick: nur Ordner löschen.
-- Offen am CCI 1200: Ordner anlegen (Schritt 1) und Kopieren (Schritt 4). FS_LOKAL muss es geben (Übung 156b).
+- File server: create a folder, rename and copy a file, clean up (FsMkDir, FsPut, FsMove, FsDir, FsDelete)
+- NmGetCfInfo (network, filter FS_ADD/FS_FLT = NAME function 61) reports the file server, e.g. CCI 1200 with a USB stick.
+- I1 click (only with a server): 1. create FS_ORDNER, 2. FS_LOKAL to a.txt, 3. rename a.txt to b.txt, 4. copy b.txt to c.txt, 5. list the folder, 6. delete the folder.
+- Each step starts only after CNF of the previous one. On ERR the chain stops: Q1 off, s16Status and u16FsError of the step in the watch. I2 click: only delete the folder.
+- Open on the CCI 1200: create folder (step 1) and copy (step 4). FS_LOKAL must exist (exercise 156b).
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

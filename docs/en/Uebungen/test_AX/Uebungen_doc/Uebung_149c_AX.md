@@ -1,6 +1,6 @@
-# Uebung_149c_AX: Übung zu ETP empfangen mit zu kleinem Puffer (OVERFLOW)
+# Uebung_149c_AX: Exercise on receiving ETP with a buffer that is too small (OVERFLOW)
 
-This article describes the 4diac IDE sub-application Uebung_149c_AX (Übung zu ETP empfangen mit zu kleinem Puffer (OVERFLOW)).
+This article describes the 4diac IDE sub-application Uebung_149c_AX (Exercise on receiving ETP with a buffer that is too small (OVERFLOW)).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_149c_AX (Übung zu E
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu ETP empfangen mit zu kleinem Puffer (OVERFLOW)**
+The main objective of this exercise is to implement the following requirement: **Exercise on receiving ETP with a buffer that is too small (OVERFLOW)**
 
 -----
 
@@ -39,10 +39,10 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- ETP empfangen mit zu kleinem Puffer: PGN PropA2 0x1EF00 (Sender: Übung 149)
-- Der Partner sendet 4000 Byte, der Puffer hat nur 1785 Byte.
-- Watch: u16DaSize = 4000 (echte Länge), OVERFLOW = TRUE, Data ist nach 1785 Byte abgeschnitten.
-- Firmware ab LOGIBUS 24534469 auf BEIDEN Geräten.
+- Receive ETP with a buffer that is too small: PGN PropA2 0x1EF00 (sender: exercise 149)
+- The partner sends 4000 bytes, the buffer holds only 1785 bytes.
+- Watch: u16DaSize = 4000 (real length), OVERFLOW = TRUE, Data is cut off after 1785 bytes.
+- Firmware from LOGIBUS 24534469 on BOTH devices.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

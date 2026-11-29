@@ -1,6 +1,6 @@
-# Uebung_163: Übung zu logiBUS_ENC_ID und logiBUS_QW_SERVO: Servo mit dem Drehgeber stellen
+# Uebung_163: Exercise on logiBUS_ENC_ID and logiBUS_QW_SERVO: set a servo with the rotary encoder
 
-This article describes the 4diac IDE sub-application Uebung_163 (Übung zu logiBUS_ENC_ID und logiBUS_QW_SERVO: Servo mit dem Drehgeber stellen).
+This article describes the 4diac IDE sub-application Uebung_163 (Exercise on logiBUS_ENC_ID and logiBUS_QW_SERVO: set a servo with the rotary encoder).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_163 (Übung zu logiB
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu logiBUS_ENC_ID und logiBUS_QW_SERVO: Servo mit dem Drehgeber stellen**
+The main objective of this exercise is to implement the following requirement: **Exercise on logiBUS_ENC_ID and logiBUS_QW_SERVO: set a servo with the rotary encoder**
 
 -----
 
@@ -59,11 +59,11 @@ The exercise consists of the sub-application Uebung_163.SUB, which uses the foll
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Servo mit dem Inkrementalgeber stellen (Servo an Q1).
-- Position 0 = Mitte 90 Grad. Je Raste 5 Grad: ins Minus Richtung 0 Grad, ins Plus Richtung 180 Grad. F_LIMIT hält den Winkel zwischen 0 und 180 Grad.
-- Winkel * 64255 / 180 ergibt OUT (0..16#FAFF) für logiBUS_QW_SERVO. Der Winkel steht am VT auf OutputNumber N1.
-- Beim Start fragt INITO die Position einmal ab, der Servo fährt auf 90 Grad. I9 Klick: RST, zurück auf 90 Grad.
-- PULSE_MIN/PULSE_MAX (hier 500/2500 us für 0/180 Grad) laut Datenblatt des Servos anpassen. Viele Servos machen mit 1000/2000 us nur etwa 90 Grad Weg.
+- Set the servo with the incremental encoder (servo at Q1).
+- Position 0 = center 90 degrees. 5 degrees per detent: towards minus toward 0 degrees, towards plus toward 180 degrees. F_LIMIT keeps the angle between 0 and 180 degrees.
+- Angle * 64255 / 180 gives OUT (0..16#FAFF) for logiBUS_QW_SERVO. The angle is on OutputNumber N1 at the VT.
+- At start INITO asks for the position once, the servo moves to 90 degrees. I9 click: RST, back to 90 degrees.
+- Adjust PULSE_MIN/PULSE_MAX (here 500/2500 us for 0/180 degrees) according to the datasheet of the servo. Many servos only travel about 90 degrees with 1000/2000 us.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

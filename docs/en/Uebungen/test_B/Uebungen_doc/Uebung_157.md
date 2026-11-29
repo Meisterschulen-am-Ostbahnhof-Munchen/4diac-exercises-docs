@@ -1,6 +1,6 @@
-# Uebung_157: Übung zu FsInfo/FsDir: File Server abfragen und Verzeichnis listen
+# Uebung_157: Exercise on FsInfo/FsDir: query the file server and list a directory
 
-This article describes the 4diac IDE sub-application Uebung_157 (Übung zu FsInfo/FsDir: File Server abfragen und Verzeichnis listen).
+This article describes the 4diac IDE sub-application Uebung_157 (Exercise on FsInfo/FsDir: query the file server and list a directory).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_157 (Übung zu FsInf
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu FsInfo/FsDir: File Server abfragen und Verzeichnis listen**
+The main objective of this exercise is to implement the following requirement: **Exercise on FsInfo/FsDir: query the file server and list a directory**
 
 -----
 
@@ -52,11 +52,11 @@ The exercise uses the common pattern with `NmGetCfInfo` (IND/RSP): `IND` trigger
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- File Server: Eigenschaften abfragen und Verzeichnis listen (FsInfo, FsDir)
-- NmGetCfInfo (network, Filter FS_ADD/FS_FLT = NAME-Funktion 61) meldet den File Server, z. B. CCI 1200 mit USB-Stick.
-- I1 Klick (nur mit Server): FsInfo, dann FsDir auf FS_WURZEL ('.'). Q1 an = fertig, Q1 aus = Fehler.
-- Watch Info: u8Version, u8VolumeStatus (255 = meldet keinen), u32TotalKB, u32FreeKB. Watch Liste: u16Count, asName, au32Size (logibus_test.txt aus Übung 156: 24 Byte).
-- Bei ERR s16Status und u16FsError. Mehr als 16 Einträge: ERR mit E_OVERFLOW (-6), die ersten 16 stehen trotzdem drin.
+- File server: query properties and list a directory (FsInfo, FsDir)
+- NmGetCfInfo (network, filter FS_ADD/FS_FLT = NAME function 61) reports the file server, e.g. CCI 1200 with a USB stick.
+- I1 click (only with a server): FsInfo, then FsDir on FS_WURZEL ('.'). Q1 on = done, Q1 off = error.
+- Watch Info: u8Version, u8VolumeStatus (255 = reports none), u32TotalKB, u32FreeKB. Watch list: u16Count, asName, au32Size (logibus_test.txt from exercise 156: 24 bytes).
+- On ERR s16Status and u16FsError. More than 16 entries: ERR with E_OVERFLOW (-6), the first 16 are still included.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

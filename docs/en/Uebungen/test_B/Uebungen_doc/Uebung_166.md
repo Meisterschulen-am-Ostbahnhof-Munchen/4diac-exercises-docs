@@ -1,6 +1,6 @@
-# Uebung_166: Übung zu WIFI_AP und WIFI_MODE: eigener Access Point
+# Uebung_166: Exercise on WIFI_AP and WIFI_MODE: own access point
 
-This article describes the 4diac IDE sub-application Uebung_166 (Übung zu WIFI_AP und WIFI_MODE: eigener Access Point).
+This article describes the 4diac IDE sub-application Uebung_166 (Exercise on WIFI_AP and WIFI_MODE: own access point).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_166 (Übung zu WIFI_
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu WIFI_AP und WIFI_MODE: eigener Access Point**
+The main objective of this exercise is to implement the following requirement: **Exercise on WIFI_AP and WIFI_MODE: own access point**
 
 -----
 
@@ -53,12 +53,12 @@ The exercise consists of the sub-application Uebung_166.SUB, which uses the foll
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Eigener Access Point (WIFI_AP, WIFI_MODE, logiBUS_wifi).
-- I1 Klick: WIFI_AP übernimmt SSID 'logiBUS_Uebung', Passwort, Kanal 1 und max. 4 Geräte, danach schaltet WIFI_MODE auf Mode 2 (AP).
-- I2 Klick: WLAN aus (Mode 0). INIT schaltet nichts, erst REQ.
-- Achtung: Ein Moduswechsel oder DISCONNECT schneidet eine IDE-Verbindung ab, die über dasselbe WLAN läuft.
-- Q1 an = mindestens ein Gerät verbunden (Handy mit 'logiBUS_Uebung' verbinden). Watch Status: ApIP, ApClients.
-- Passwort leer = offenes Netz, sonst 8..63 Zeichen. Save = TRUE schreibt nach /data/wlan.ini (bleibt nach Neustart), hier bewusst FALSE.
+- Own access point (WIFI_AP, WIFI_MODE, logiBUS_wifi).
+- I1 click: WIFI_AP takes over SSID 'logiBUS_Uebung', password, channel 1 and max. 4 devices, then WIFI_MODE switches to mode 2 (AP).
+- I2 click: WiFi off (mode 0). INIT switches nothing, only REQ does.
+- Caution: A mode change or DISCONNECT cuts off an IDE connection that runs over the same WiFi.
+- Q1 on = at least one device connected (connect a phone to 'logiBUS_Uebung'). Watch Status: ApIP, ApClients.
+- Empty password = open network, otherwise 8..63 characters. Save = TRUE writes to /data/wlan.ini (stays after a restart), deliberately FALSE here.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

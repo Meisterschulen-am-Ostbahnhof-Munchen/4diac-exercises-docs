@@ -1,6 +1,6 @@
-# Uebung_161_AX: Übung zu logiBUS_ENC_ID: Inkrementalgeber zählen, Taster setzt zurück
+# Uebung_161_AX: Exercise on logiBUS_ENC_ID: count an incremental encoder, button resets
 
-This article describes the 4diac IDE sub-application Uebung_161_AX (Übung zu logiBUS_ENC_ID: Inkrementalgeber zählen, Taster setzt zurück).
+This article describes the 4diac IDE sub-application Uebung_161_AX (Exercise on logiBUS_ENC_ID: count an incremental encoder, button resets).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_161_AX (Übung zu lo
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu logiBUS_ENC_ID: Inkrementalgeber zählen, Taster setzt zurück**
+The main objective of this exercise is to implement the following requirement: **Exercise on logiBUS_ENC_ID: count an incremental encoder, button resets**
 
 -----
 
@@ -40,10 +40,10 @@ The exercise consists of the sub-application Uebung_161_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Drehen: IND mit der Position in IN (DWORD). F_DWORD_TO_DINT macht daraus die vorzeichenbehaftete Position (Watch: Position.OUT).
-- Q1 an = Position größer 0. I9 Klick: RST setzt die Position auf 0.
-- Resolution 1 = ein Schritt je Raste, 2 oder 4 = feiner. TimeRateLimit 50 ms: höchstens ein IND je 50 ms.
-- Andere Boards melden STATUS 'this board has no encoder E1'.
+- Turning: IND with the position in IN (DWORD). F_DWORD_TO_DINT turns it into the signed position (Watch: Position.OUT).
+- Q1 on = position greater than 0. I9 click: RST sets the position to 0.
+- Resolution 1 = one step per detent, 2 or 4 = finer. TimeRateLimit 50 ms: at most one IND per 50 ms.
+- Other boards report STATUS 'this board has no encoder E1'.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

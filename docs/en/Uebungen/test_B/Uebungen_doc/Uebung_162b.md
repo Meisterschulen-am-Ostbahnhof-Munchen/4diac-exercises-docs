@@ -1,6 +1,6 @@
-# Uebung_162b: Übung zu DS18B20: zwei Sensoren, einer per ROM-Code festgehalten
+# Uebung_162b: Exercise on DS18B20: two sensors, one pinned by ROM code
 
-This article describes the 4diac IDE sub-application Uebung_162b (Übung zu DS18B20: zwei Sensoren, einer per ROM-Code festgehalten).
+This article describes the 4diac IDE sub-application Uebung_162b (Exercise on DS18B20: two sensors, one pinned by ROM code).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_162b (Übung zu DS18
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu DS18B20: zwei Sensoren, einer per ROM-Code festgehalten**
+The main objective of this exercise is to implement the following requirement: **Exercise on DS18B20: two sensors, one pinned by ROM code**
 
 -----
 
@@ -41,10 +41,10 @@ The exercise consists of the sub-application Uebung_162b.SUB, which uses the fol
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Sensor_1 nimmt den ersten Sensor der Suche (Index 0), Sensor_2 den zweiten (Index 1). Q1/Q2 an = wärmer als 25 °C.
-- Die Suchreihenfolge hängt am ROM-Code. Kommt ein Sensor dazu, kann sich die Zuordnung ändern.
-- Festhalten: Sensor_2.ROMO im Watch ablesen und als ROM (LWORD#16#...) bei Sensor_2 eintragen. Dann zählt Index nicht mehr.
-- Watch: Temp, QO, STATUS, ROMO je Sensor.
+- Sensor_1 takes the first sensor of the search (index 0), Sensor_2 the second (index 1). Q1/Q2 on = warmer than 25 °C.
+- The search order depends on the ROM code. If a sensor is added, the assignment can change.
+- To pin it down: read Sensor_2.ROMO in the watch and enter it as ROM (LWORD#16#...) at Sensor_2. Then Index no longer counts.
+- Watch: Temp, QO, STATUS, ROMO per sensor.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

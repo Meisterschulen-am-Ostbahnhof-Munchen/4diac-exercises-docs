@@ -1,6 +1,6 @@
-# Uebung_155_AX: Stoßfreie Hand/Auto-Umschaltung CTRL_PI_AR, simulierte PT1-Strecke
+# Uebung_155_AX: Bumpless manual/auto switching CTRL_PI_AR, simulated PT1 plant
 
-This article describes the 4diac IDE sub-application Uebung_155_AX (Stoßfreie Hand/Auto-Umschaltung CTRL_PI_AR, simulierte PT1-Strecke).
+This article describes the 4diac IDE sub-application Uebung_155_AX (Bumpless manual/auto switching CTRL_PI_AR, simulated PT1 plant).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_155_AX (Stoßfreie H
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Stoßfreie Hand/Auto-Umschaltung CTRL_PI_AR, simulierte PT1-Strecke**
+The main objective of this exercise is to implement the following requirement: **Bumpless manual/auto switching CTRL_PI_AR, simulated PT1 plant**
 
 -----
 
@@ -67,14 +67,14 @@ The exercise consists of the sub-application Uebung_155_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Test stoßfreie Hand/Auto-Umschaltung (CTRL_PI_AR, OSCAT-Fix #385)
-- Strecke simuliert: PT1 (5 s) aus Y, Takt 100 ms, startet von selbst.
-- I1 = Hand/Auto (Start: Auto), I2 = RST Integrator, I3 = Ausgang sperren (Strecke bekommt 0).
-- Handwert M_I: 40 (fest, LIT_M_I). Watch: Y.IN, STRECKE_PT1.out (Istwert), DIFF.IN, LIM.IN.
-- (1) I1 Hand: Y = M_I. I1 Auto: Y springt nicht, regelt von M_I aus weiter.
-- (2) Start in Auto: Y beginnt bei 50 (KP*DIFF), läuft nicht erst bis LH hoch.
-- (3) Gegenprobe: in Auto I2 drücken -> Integrator 0, Y springt auf KP*DIFF.
-- (4) Windup: I3 sperren -> Istwert fällt, Y läuft bis LH (100), LIM = TRUE. Lösung im Projekt: RST bei steigender Freigabe.
+- Test of bumpless manual/auto switching (CTRL_PI_AR, OSCAT fix #385)
+- Simulated plant: PT1 (5 s) from Y, clock 100 ms, starts by itself.
+- I1 = manual/auto (start: auto), I2 = RST integrator, I3 = block output (the plant gets 0).
+- Manual value M_I: 40 (fixed, LIT_M_I). Watch: Y.IN, STRECKE_PT1.out (actual value), DIFF.IN, LIM.IN.
+- (1) I1 manual: Y = M_I. I1 auto: Y does not jump, the control continues from M_I.
+- (2) Start in auto: Y starts at 50 (KP*DIFF), it does not first ramp up to LH.
+- (3) Counter-check: press I2 in auto -> integrator 0, Y jumps to KP*DIFF.
+- (4) Windup: block with I3 -> actual value falls, Y runs up to LH (100), LIM = TRUE. Solution in the project: RST on rising enable.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

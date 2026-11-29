@@ -1,6 +1,6 @@
-# Uebung_176_AX: Übung zu TPMS_LEARN: Sensor anlernen
+# Uebung_176_AX: Exercise on TPMS_LEARN: learn a sensor
 
-This article describes the 4diac IDE sub-application Uebung_176_AX (Übung zu TPMS_LEARN: Sensor anlernen).
+This article describes the 4diac IDE sub-application Uebung_176_AX (Exercise on TPMS_LEARN: learn a sensor).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_176_AX (Übung zu TP
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu TPMS_LEARN: Sensor anlernen**
+The main objective of this exercise is to implement the following requirement: **Exercise on TPMS_LEARN: learn a sensor**
 
 -----
 
@@ -60,11 +60,11 @@ The exercise consists of the sub-application Uebung_176_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- Sensor anlernen (TPMS_LEARN, logiBUS_tpms).
-- I1 Klick: REQ startet das Anlernen für Seconds = 60 s. Q2 an = Anlernen läuft (Remaining > 0).
-- IND bei jedem neuen, unbekannten Sensor: Count, dazu ID, Pressure, Battery und RSSI des neuesten Sensors. Q1 an = mindestens ein Sensor gefunden.
-- I2 Klick: nächster Sensor (Index 1, 2, ...), I3 Klick: zurück auf Index 0 (zuerst gesehen). GET antwortet mit CNF.
-- Druck_bar.OUT = Druck in bar. Die angezeigte ID dann in Übung 168 bei TPMS_SENSOR eintragen.
+- Learn a sensor (TPMS_LEARN, logiBUS_tpms).
+- I1 click: REQ starts learning for Seconds = 60 s. Q2 on = learning is running (Remaining > 0).
+- IND for every new, unknown sensor: Count, plus ID, Pressure, Battery and RSSI of the newest sensor. Q1 on = at least one sensor found.
+- I2 click: next sensor (index 1, 2, ...), I3 click: back to index 0 (seen first). GET answers with CNF.
+- Druck_bar.OUT = pressure in bar. Then enter the displayed ID in exercise 168 at TPMS_SENSOR.
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 

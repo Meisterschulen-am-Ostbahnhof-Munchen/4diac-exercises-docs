@@ -1,6 +1,6 @@
-# Uebung_162_AX: Übung zu DS18B20: Temperatur messen, Q1 über 25 °C
+# Uebung_162_AX: Exercise on DS18B20: measure temperature, Q1 above 25 °C
 
-This article describes the 4diac IDE sub-application Uebung_162_AX (Übung zu DS18B20: Temperatur messen, Q1 über 25 °C).
+This article describes the 4diac IDE sub-application Uebung_162_AX (Exercise on DS18B20: measure temperature, Q1 above 25 °C).
 
 ----
 
@@ -8,7 +8,7 @@ This article describes the 4diac IDE sub-application Uebung_162_AX (Übung zu DS
 
 ## Objective of the Exercise
 
-The main objective of this exercise is to implement the following requirement: **Übung zu DS18B20: Temperatur messen, Q1 über 25 °C**
+The main objective of this exercise is to implement the following requirement: **Exercise on DS18B20: measure temperature, Q1 above 25 °C**
 
 -----
 
@@ -33,10 +33,10 @@ The exercise consists of the sub-application Uebung_162_AX.SUB, which uses the f
 
 ## Sequence and expected behavior (from the comment in the network)
 
-- IND nach jeder Messrunde (ca. 1 s, 12 Bit). Q1 an = wärmer als 25 °C (Sensor in der Hand anwärmen).
-- Watch: QO (TRUE = Temp gültig, nur dann feuert der Plug Temp), STATUS, ROMO (ROM-Code des Sensors, für Übung 162b notieren).
-- STATUS z. B. 'sensor not found', 'power-on value 85 C' (erste Messung noch nicht fertig), 'no 1-Wire bus on this board'.
-- Weiter: Übung 162b (zwei Sensoren, einer per ROM-Code festgehalten).
+- IND after every measurement round (about 1 s, 12 bit). Q1 on = warmer than 25 °C (warm the sensor in your hand).
+- Watch: QO (TRUE = Temp valid, only then the plug fires Temp), STATUS, ROMO (ROM code of the sensor, note it for exercise 162b).
+- STATUS e.g. 'sensor not found', 'power-on value 85 C' (first measurement not finished yet), 'no 1-Wire bus on this board'.
+- Next: exercise 162b (two sensors, one pinned by ROM code).
 
 Note: The exercise has not been tested on hardware yet. The description comes from the sub-application and its comment, the behavior is to be read as expected.
 
