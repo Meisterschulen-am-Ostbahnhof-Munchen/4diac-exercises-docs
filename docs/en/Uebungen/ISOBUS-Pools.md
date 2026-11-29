@@ -11,7 +11,7 @@ The training project has 18 ISOBUS pools (ISO Designer projects under `Ventilste
 
 | Pool | Title | Projects | Exercises | Other |
 | --- | --- | --- | --- | --- |
-| `Workspace` | Standard UI (**default**) | test_AX, test_B | 368 | – |
+| `Workspace` | Standard UI (**default**) | test_AX, test_B | 368 | `GcfFunctionCall`, `OPC_UA_Lokal` |
 | `Workspace_AI` | Analog input | test_AX | 0 | `InputOutputTester/Button_AI_MV_OPC_UA`, `InputOutputTester/Button_AI_OPC_UA`, `InputOutputTester/Button_AI_Scaled_OPC_UA` |
 | `Workspace_AI_Calibrate_2P` | Analog input, 2-point calibration | test_AX | 0 | `InputOutputTester/Button_AI_Calibrate_2P_OPC_UA`, `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA` |
 | `Workspace_AI_Calibrate_3P` | Analog input, 3-point calibration | test_AX | 0 | `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA` |
@@ -20,8 +20,8 @@ The training project has 18 ISOBUS pools (ISO Designer projects under `Ventilste
 | `Workspace_Dreieck` | Triangle | test_AX, test_B | 9 | – |
 | `Workspace_Empty` | Empty pool | – | 0 | – |
 | `Workspace_Horse` | Horse | test_AX, test_B | 3 | – |
-| `Workspace_Hysterese_Horizontal` | Hysteresis, horizontal | test_AX | 2 | – |
-| `Workspace_Hysterese_Vertikal` | Hysteresis, vertical | test_AX | 2 | – |
+| `Workspace_Hysterese_Horizontal` | Hysteresis, horizontal | test_AX | 0 | `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog` |
+| `Workspace_Hysterese_Vertikal` | Hysteresis, vertical | test_AX | 0 | `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog` |
 | `Workspace_Joystick` | Joystick | – | 0 | – |
 | `Workspace_PI` | PI controller | test_AX | 0 | `InputOutputTester/Button_PI_OPC_UA` |
 | `Workspace_PWM` | PWM | test_AX, test_B | 11 | – |
@@ -50,14 +50,6 @@ Almost all exercises with a user interface use the default pool: 217 in `test_AX
 - **test_AX:** `Uebung_080f_AX`
 - **test_B:** `Uebung_080f`, `Uebung_213c`
 
-### `Workspace_Hysterese_Horizontal`
-
-- **test_AX:** `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog`
-
-### `Workspace_Hysterese_Vertikal`
-
-- **test_AX:** `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog`
-
 ### `Workspace_PWM`
 
 - **test_AX:** `Uebung_028b2_AR`, `Uebung_028b_AR`, `Uebung_028c2_AR`, `Uebung_028c3_AR`, `Uebung_028c_AR`, `Uebung_034a1_Q1_AX`, `Uebung_034a1_Q2_AX`, `Uebung_034a1_Q4_AX`
@@ -75,14 +67,11 @@ Almost all exercises with a user interface use the default pool: 217 in `test_AX
 - `Workspace_AI_Calibrate_3P`: no numbered exercise, used by `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA`.
 - `Workspace_DIDO`: no numbered exercise, used by `InputOutputTester/Button`, `InputOutputTester/Button_DIDO_OPC_UA`, `InputOutputTester/SoftKey`.
 - `Workspace_Empty`: no reference found in the `.SUB` files.
+- `Workspace_Hysterese_Horizontal`: no numbered exercise, used by `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog`.
+- `Workspace_Hysterese_Vertikal`: no numbered exercise, used by `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog`.
 - `Workspace_Joystick`: no reference found in the `.SUB` files.
 - `Workspace_PI`: no numbered exercise, used by `InputOutputTester/Button_PI_OPC_UA`.
 - `Workspace_PWM12`: no numbered exercise, used by `InputOutputTester/Button_PWM_OPC_UA`.
 - `Workspace_Scroll`: no numbered exercise, used by `Scroll`.
 - `Workspace_TC_SC`: no reference found in the `.SUB` files.
 
-## Open points
-
-- The exercises `Uebung_060` (test_B) and `Uebung_060_AX` (test_AX) use task controller constants (`Uebungen::const::TC::TCPool`). Which pool belongs to them is not stated in the sources. I did not assign them to a pool, it is probably `Workspace_TC_SC`.
-- `Workspace_Empty`, `Workspace_Joystick` and `Workspace_TC_SC` are not named by any exercise in the `.SUB` files.
-- The pool titles are derived from the folder names and not confirmed by the development.

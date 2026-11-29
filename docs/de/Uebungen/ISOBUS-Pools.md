@@ -11,7 +11,7 @@ Das Trainingsprojekt hat 18 ISOBUS-Pools (ISO-Designer-Projekte unter `Ventilste
 
 | Pool | Titel | Projekte | Übungen | Sonstiges |
 | --- | --- | --- | --- | --- |
-| `Workspace` | Standard-Bedienoberfläche (**Standard**) | test_AX, test_B | 368 | – |
+| `Workspace` | Standard-Bedienoberfläche (**Standard**) | test_AX, test_B | 368 | `GcfFunctionCall`, `OPC_UA_Lokal` |
 | `Workspace_AI` | Analogeingang | test_AX | 0 | `InputOutputTester/Button_AI_MV_OPC_UA`, `InputOutputTester/Button_AI_OPC_UA`, `InputOutputTester/Button_AI_Scaled_OPC_UA` |
 | `Workspace_AI_Calibrate_2P` | Analogeingang, 2-Punkt-Kalibrierung | test_AX | 0 | `InputOutputTester/Button_AI_Calibrate_2P_OPC_UA`, `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA` |
 | `Workspace_AI_Calibrate_3P` | Analogeingang, 3-Punkt-Kalibrierung | test_AX | 0 | `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA` |
@@ -20,8 +20,8 @@ Das Trainingsprojekt hat 18 ISOBUS-Pools (ISO-Designer-Projekte unter `Ventilste
 | `Workspace_Dreieck` | Dreieck | test_AX, test_B | 9 | – |
 | `Workspace_Empty` | Leerer Pool | – | 0 | – |
 | `Workspace_Horse` | Pferd | test_AX, test_B | 3 | – |
-| `Workspace_Hysterese_Horizontal` | Hysterese, horizontal | test_AX | 2 | – |
-| `Workspace_Hysterese_Vertikal` | Hysterese, vertikal | test_AX | 2 | – |
+| `Workspace_Hysterese_Horizontal` | Hysterese, horizontal | test_AX | 0 | `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog` |
+| `Workspace_Hysterese_Vertikal` | Hysterese, vertikal | test_AX | 0 | `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog` |
 | `Workspace_Joystick` | Joystick | – | 0 | – |
 | `Workspace_PI` | PI-Regler | test_AX | 0 | `InputOutputTester/Button_PI_OPC_UA` |
 | `Workspace_PWM` | PWM | test_AX, test_B | 11 | – |
@@ -50,14 +50,6 @@ Fast alle Übungen mit Bedienoberfläche benutzen den Standard-Pool: 217 in `tes
 - **test_AX:** `Uebung_080f_AX`
 - **test_B:** `Uebung_080f`, `Uebung_213c`
 
-### `Workspace_Hysterese_Horizontal`
-
-- **test_AX:** `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog`
-
-### `Workspace_Hysterese_Vertikal`
-
-- **test_AX:** `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog`
-
 ### `Workspace_PWM`
 
 - **test_AX:** `Uebung_028b2_AR`, `Uebung_028b_AR`, `Uebung_028c2_AR`, `Uebung_028c3_AR`, `Uebung_028c_AR`, `Uebung_034a1_Q1_AX`, `Uebung_034a1_Q2_AX`, `Uebung_034a1_Q4_AX`
@@ -75,14 +67,11 @@ Fast alle Übungen mit Bedienoberfläche benutzen den Standard-Pool: 217 in `tes
 - `Workspace_AI_Calibrate_3P`: keine nummerierte Übung, verwendet von `InputOutputTester/Button_AI_Calibrate_3P_OPC_UA`.
 - `Workspace_DIDO`: keine nummerierte Übung, verwendet von `InputOutputTester/Button`, `InputOutputTester/Button_DIDO_OPC_UA`, `InputOutputTester/SoftKey`.
 - `Workspace_Empty`: kein Verweis in den `.SUB` gefunden.
+- `Workspace_Hysterese_Horizontal`: keine nummerierte Übung, verwendet von `Uebung_HystereseHorizontal_AX_simple`, `Uebung_HystereseHorizontal_AX_withAnalog`.
+- `Workspace_Hysterese_Vertikal`: keine nummerierte Übung, verwendet von `Uebung_HystereseVertikal_AX_simple`, `Uebung_HystereseVertikal_AX_withAnalog`.
 - `Workspace_Joystick`: kein Verweis in den `.SUB` gefunden.
 - `Workspace_PI`: keine nummerierte Übung, verwendet von `InputOutputTester/Button_PI_OPC_UA`.
 - `Workspace_PWM12`: keine nummerierte Übung, verwendet von `InputOutputTester/Button_PWM_OPC_UA`.
 - `Workspace_Scroll`: keine nummerierte Übung, verwendet von `Scroll`.
 - `Workspace_TC_SC`: kein Verweis in den `.SUB` gefunden.
 
-## Offene Punkte
-
-- Die Übung `Uebung_060` (test_B) und `Uebung_060_AX` (test_AX) verwenden Task-Controller-Konstanten (`Uebungen::const::TC::TCPool`). Welcher Pool dazu gehört, steht nicht in den Quellen. Ich habe sie keinem Pool zugeordnet, vermutlich ist es `Workspace_TC_SC`.
-- `Workspace_Empty`, `Workspace_Joystick` und `Workspace_TC_SC` werden in den `.SUB` von keiner Übung genannt.
-- Die Titel der Pools sind aus den Ordnernamen abgeleitet und nicht von der Entwicklung bestätigt.
