@@ -75,3 +75,10 @@ Fast alle Übungen mit Bedienoberfläche benutzen den Standard-Pool: 217 in `tes
 - `Workspace_Scroll`: keine nummerierte Übung, verwendet von `Scroll`.
 - `Workspace_TC_SC`: kein Verweis in den `.SUB` gefunden.
 
+## Offene Punkte
+
+- `Uebung_060` und `Uebung_060_AX` verwenden `Uebungen::const::TC::TCPool`. Das ist **kein** VT-Pool, sondern eine von Hand geschriebene Konstantendatei für den Task Controller (DDOP). Diese Übungen gehören deshalb zu keinem Pool.
+- `Button_AI_Calibrate_3P_OPC_UA` nutzt auch Konstanten von `Workspace_AI_Calibrate_2P`. Beide Skripte schreiben in dasselbe Paket `UT::AIC`, die Unterscheidung läuft über die Namen der Konstanten.
+- Die Spalte „Projekte“ nennt die Projekte, in denen eine `.SUB` den Pool nutzt. Die Konstanten werden laut den `RunSkript_*.bat` in mehr Projekten erzeugt (zum Beispiel für `Workspace_DIDO`, `_Scroll`, `_Joystick` und `_TC_SC` in `test_AX` und `test_B`).
+- `Workspace_Empty`, `Workspace_Joystick` und `Workspace_TC_SC` werden in den `.SUB` von keiner Übung genannt.
+- Die Titel der Pools sind aus den Ordnernamen abgeleitet und nicht von der Entwicklung bestätigt.

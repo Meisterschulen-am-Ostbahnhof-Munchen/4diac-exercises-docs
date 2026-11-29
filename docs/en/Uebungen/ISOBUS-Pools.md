@@ -75,3 +75,10 @@ Almost all exercises with a user interface use the default pool: 217 in `test_AX
 - `Workspace_Scroll`: no numbered exercise, used by `Scroll`.
 - `Workspace_TC_SC`: no reference found in the `.SUB` files.
 
+## Open points
+
+- `Uebung_060` and `Uebung_060_AX` use `Uebungen::const::TC::TCPool`. That is **not** a VT pool but a hand-written constants file for the task controller (DDOP). These exercises therefore belong to no pool.
+- `Button_AI_Calibrate_3P_OPC_UA` also uses constants of `Workspace_AI_Calibrate_2P`. Both scripts write into the same package `UT::AIC`, the distinction is made through the names of the constants.
+- The column "Projects" names the projects in which a `.SUB` uses the pool. According to the `RunSkript_*.bat` the constants are generated in more projects (for example for `Workspace_DIDO`, `_Scroll`, `_Joystick` and `_TC_SC` in `test_AX` and `test_B`).
+- `Workspace_Empty`, `Workspace_Joystick` and `Workspace_TC_SC` are not named by any exercise in the `.SUB` files.
+- The pool titles are derived from the folder names and not confirmed by the development.
