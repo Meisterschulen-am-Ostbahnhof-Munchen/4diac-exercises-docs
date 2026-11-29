@@ -14,7 +14,7 @@ Das Ziel dieser Übung ist die Umsetzung folgender Anforderung: **Übung zu ISOB
 
 ## Gegenstück
 
-Dieser Sender beantwortet auch Requests. Als Gegenstück passen der Empfänger [Uebung_130_AX](Uebung_130_AX.md), der zyklische Empfänger [Uebung_131_AX](Uebung_131_AX.md) sowie die anfragenden Übungen [Uebung_132_AX](Uebung_132_AX.md) und [Uebung_133_AX](Uebung_133_AX.md). Er adressiert das Ziel über `VT_ADD`, die anderen Sender über `PEAK_ADD`. Siehe auch die [CAN-Übersicht](Uebungen_CAN_Uebersicht.md).
+Dieser Sender sendet zyklisch (Baustein `AlPgnTxNew8Bcycl`, „Send data cyclic“). Ob er auch Requests beantwortet, ist nicht belegt. Als Gegenstück passen der Empfänger [Uebung_130_AX](Uebung_130_AX.md), der zyklische Empfänger [Uebung_131_AX](Uebung_131_AX.md) sowie die anfragenden Übungen [Uebung_132_AX](Uebung_132_AX.md) und [Uebung_133_AX](Uebung_133_AX.md). Er adressiert das Ziel über `VT_ADD`, die Sender 126, 126b und 126b2 über `PEAK_ADD`. Die Sender 128 und 128b senden global (`ADD_ALL_PASS`). Siehe auch die [CAN-Übersicht](Uebungen_CAN_Uebersicht.md).
 
 ## Beschreibung und Komponenten
 

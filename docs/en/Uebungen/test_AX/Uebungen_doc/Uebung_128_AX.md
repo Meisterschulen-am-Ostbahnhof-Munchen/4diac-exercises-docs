@@ -14,7 +14,7 @@ The main objective of this exercise is to implement the following requirement: *
 
 ## Counterpart
 
-This sender (global, does not answer requests) has the receivers [Uebung_130_AX](Uebung_130_AX.md) and [Uebung_131_AX](Uebung_131_AX.md) as counterparts. The requesting exercises [Uebung_132_AX](Uebung_132_AX.md) and [Uebung_133_AX](Uebung_133_AX.md) do **not** match, because this block does not answer a Request for PGN. See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
+This sender (global, does not answer requests) has the receivers [Uebung_130_AX](Uebung_130_AX.md) and [Uebung_131_AX](Uebung_131_AX.md) as counterparts. The requesting exercises [Uebung_132_AX](Uebung_132_AX.md) and [Uebung_133_AX](Uebung_133_AX.md) do **not** match, because this block does not answer a Request for PGN. With 131 as the counterpart there is a communication interruption after 1.5 s (`u16CtrlTime` = 1500), because this sender only sends on a key press at I1. The key therefore has to be pressed repeatedly. See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
 
 ## Description and Components
 

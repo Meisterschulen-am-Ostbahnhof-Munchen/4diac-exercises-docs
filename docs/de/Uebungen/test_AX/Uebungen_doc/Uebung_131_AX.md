@@ -14,7 +14,7 @@ Das Ziel dieser Übung ist die Umsetzung folgender Anforderung: **Übung zu ISOB
 
 ## Gegenstück
 
-Gegenstück ist ein zyklischer Sender mit gleicher PGN: [Uebung_126_AX](Uebung_126_AX.md), [Uebung_126b_AX](Uebung_126b_AX.md), [Uebung_126b2_AX](Uebung_126b2_AX.md) oder [Uebung_127_AX](Uebung_127_AX.md). Siehe auch die [CAN-Übersicht](Uebungen_CAN_Uebersicht.md).
+Gegenstück ist ein zyklischer Sender mit gleicher PGN: [Uebung_126_AX](Uebung_126_AX.md), [Uebung_126b_AX](Uebung_126b_AX.md), [Uebung_126b2_AX](Uebung_126b2_AX.md) [Uebung_127_AX](Uebung_127_AX.md) oder [Uebung_128_AX](Uebung_128_AX.md). Uebung 128 sendet nur auf einen Tastendruck, nicht zyklisch, deshalb meldet dieser Empfänger nach 1,5 s ohne weiteren Tastendruck eine Kommunikationsunterbrechung. Siehe auch die [CAN-Übersicht](Uebungen_CAN_Uebersicht.md).
 
 ## Beschreibung und Komponenten
 

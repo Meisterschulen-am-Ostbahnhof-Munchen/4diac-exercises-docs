@@ -14,7 +14,7 @@ The main objective of this exercise is to implement the following requirement: *
 
 ## Counterpart
 
-This sender also answers requests. Matching counterparts are the receiver [Uebung_130_AX](Uebung_130_AX.md), the cyclic receiver [Uebung_131_AX](Uebung_131_AX.md) and the requesting exercises [Uebung_132_AX](Uebung_132_AX.md) and [Uebung_133_AX](Uebung_133_AX.md). It addresses the destination via `VT_ADD`, the other senders via `PEAK_ADD`. See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
+This sender sends cyclically (block `AlPgnTxNew8Bcycl`, "Send data cyclic"). Whether it also answers requests is not proven. Matching counterparts are the receiver [Uebung_130_AX](Uebung_130_AX.md), the cyclic receiver [Uebung_131_AX](Uebung_131_AX.md) and the requesting exercises [Uebung_132_AX](Uebung_132_AX.md) and [Uebung_133_AX](Uebung_133_AX.md). It addresses the destination via `VT_ADD`, the senders 126, 126b and 126b2 via `PEAK_ADD`. The senders 128 and 128b send globally (`ADD_ALL_PASS`). See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
 
 ## Description and Components
 

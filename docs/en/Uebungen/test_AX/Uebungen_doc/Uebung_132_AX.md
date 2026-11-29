@@ -14,7 +14,7 @@ The main objective of this exercise is to implement the following requirement: *
 
 ## Counterpart
 
-The counterpart is a sender that answers requests: [Uebung_126_AX](Uebung_126_AX.md), [Uebung_126b_AX](Uebung_126b_AX.md), [Uebung_126b2_AX](Uebung_126b2_AX.md) or [Uebung_127_AX](Uebung_127_AX.md). [Uebung_128_AX](Uebung_128_AX.md) sends the same PGN but does not answer requests. See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
+The counterpart is a sender that answers requests: [Uebung_126_AX](Uebung_126_AX.md), [Uebung_126b_AX](Uebung_126b_AX.md), [Uebung_126b2_AX](Uebung_126b2_AX.md) or [Uebung_127_AX](Uebung_127_AX.md) (for 127 answering is not proven). [Uebung_128_AX](Uebung_128_AX.md) sends the same PGN but does not answer requests. See also the [CAN overview](Uebungen_CAN_Uebersicht.md).
 
 ## Description and Components
 
