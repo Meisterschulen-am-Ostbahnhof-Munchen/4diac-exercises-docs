@@ -36,3 +36,5 @@ When `STOP` is pressed, `E_CYCLE` stops sending events. However, the flip-flop `
 ## Application Example
 
 Shows why the "stop state" must be defined when designing state machines.
+
+The solution is shown in [Uebung_007a4_AX](Uebung_007a4_AX.md): `STOP` also resets the flip-flop, so the lamp is always OFF after STOP.

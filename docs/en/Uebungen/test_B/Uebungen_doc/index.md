@@ -94,6 +94,7 @@ Here you will find all exercises from the `test_B` workspace in ascending order.
 - [Uebung_007a1](Uebung_007a1.md)
 - [Uebung_007a2](Uebung_007a2.md)
 - [Uebung_007a3](Uebung_007a3.md)
+- [Uebung_007a4](Uebung_007a4.md)
 - [Uebung_007b](Uebung_007b.md)
 - [Uebung_007c](Uebung_007c.md)
 - [Uebung_007d](Uebung_007d.md)
