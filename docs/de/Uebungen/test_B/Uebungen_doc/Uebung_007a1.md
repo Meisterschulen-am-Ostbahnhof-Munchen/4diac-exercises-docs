@@ -36,3 +36,5 @@ Wenn der `STOP`-Befehl eintrifft, stellt der `E_CYCLE` sofort seine Arbeit ein. 
 ## Fazit
 
 Diese Übung dient als Lehrbeispiel dafür, dass das bloße Anhalten eines Taktgebers nicht ausreicht, um ein System in einen sicheren (ausgeschalteten) Zustand zu überführen.
+
+Die Lösung zeigt [Uebung_007a4](Uebung_007a4.md): `STOP` setzt zusätzlich das Flip-Flop zurück, die Lampe ist nach STOP immer AUS.

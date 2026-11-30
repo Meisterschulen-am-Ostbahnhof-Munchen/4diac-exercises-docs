@@ -36,3 +36,5 @@ Wenn man `STOP` drückt, hört der `E_CYCLE` auf, Events zu senden. Das Flip-Flo
 ## Anwendungsbeispiel
 
 Zeigt, warum man beim Design von Zustandsautomaten den "Stopp-Zustand" definieren muss.
+
+Die Lösung zeigt [Uebung_007a4_AX](Uebung_007a4_AX.md): `STOP` setzt zusätzlich das Flip-Flop zurück, die Lampe ist nach STOP immer AUS.

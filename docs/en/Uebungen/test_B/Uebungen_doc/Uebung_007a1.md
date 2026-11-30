@@ -36,3 +36,5 @@ When the `STOP` instruction arrives, `E_CYCLE` immediately stops its operation. 
 ## Conclusion
 
 This exercise serves as a lesson that simply stopping a clock signal is insufficient to bring a system into a safe (off) state.
+
+The solution is shown in [Uebung_007a4](Uebung_007a4.md): `STOP` also resets the flip-flop, so the lamp is always OFF after STOP.
