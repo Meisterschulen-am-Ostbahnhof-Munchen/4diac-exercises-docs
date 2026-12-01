@@ -406,6 +406,7 @@ Hier finden Sie alle Übungen des Arbeitsbereichs `test_B` in aufsteigender Reih
 - [Uebung_183](Uebung_183.md)
 - [Uebung_184](Uebung_184.md)
 - [Uebung_185](Uebung_185.md)
+- [Uebung_186](Uebung_186.md)
 - [Uebung_201](Uebung_201.md)
 - [Uebung_201_Interlock](Uebung_201_Interlock.md)
 - [Uebung_201_Interlock_BOOL](Uebung_201_Interlock_BOOL.md)
