@@ -501,6 +501,7 @@ Here you will find all exercises from the `test_AX` workspace in ascending order
 - [Uebung_183_AX](Uebung_183_AX.md)
 - [Uebung_184_AX](Uebung_184_AX.md)
 - [Uebung_185_AX](Uebung_185_AX.md)
+- [Uebung_186_AX](Uebung_186_AX.md)
 - [Uebung_201_AX](Uebung_201_AX.md)
 - [Uebung_201_Interlock_AX](Uebung_201_Interlock_AX.md)
 - [Uebung_201_Interlock_BOOL_AX](Uebung_201_Interlock_BOOL_AX.md)
