@@ -46,3 +46,4 @@ Die Normierung (Winkel durch 180, dann Prozent-/Anteil-zu-Wort-Wandlung) bildet 
 ### 🌐 Passende Themen-Unterseiten auf ms-muc-docs.de
 
 - [🌐 Eclipse 4diac IDE & Farb-Referenz auf ms-muc-docs.de](https://www.ms-muc-docs.de/iec-61499/eclipse-4diac/)
+- [🌐 Elektromotoren auf ms-muc-docs.de](https://www.ms-muc-docs.de/elektrotechnik/elektrik/motoren/elektromotoren)
