@@ -16,3 +16,16 @@ Hier finden Sie die Übungen für Schalter am Eingang. Ein Schalter bleibt in de
 
 - [Uebung_004a_W1](Uebung_004a_W1.md)
 - [Uebung_004a_W2](Uebung_004a_W2.md)
+
+## SR-Flip-Flop
+
+- [Uebung_006_S1](Uebung_006_S1.md)
+- [Uebung_006_S2](Uebung_006_S2.md)
+- [Uebung_006_S3](Uebung_006_S3.md)
+- [Uebung_006_S4](Uebung_006_S4.md)
+- [Uebung_006_S5](Uebung_006_S5.md)
+- [Uebung_006_S6](Uebung_006_S6.md)
+- [Uebung_006_S7](Uebung_006_S7.md)
+- [Uebung_006_S8](Uebung_006_S8.md)
+- [Uebung_006_S9](Uebung_006_S9.md)
+- [Uebung_006_S10](Uebung_006_S10.md)
