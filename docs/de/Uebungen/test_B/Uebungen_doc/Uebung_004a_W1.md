@@ -1,0 +1,79 @@
+# Uebung_004a_W1: Wechselschaltung mit zwei Schaltern (IX + E_RF_TRIG)
+
+Dieser Artikel beschreibt die 4diac IDE Subapplikation Uebung_004a_W1 (Wechselschaltung mit zwei Schaltern (IX + E_RF_TRIG)).
+
+----
+
+![Uebung_004a_W1_network](./Uebung_004a_W1_network.svg)
+
+## Ziel der Übung
+
+Eine Lampe wird von zwei Stellen aus geschaltet. Jeder Schalter löst an jeder Flanke einen Wechsel aus, egal wie der andere steht.
+
+-----
+
+## Beschreibung und Komponenten
+
+Die Übung besteht aus der Subapplikation Uebung_004a_W1.SUB, welche die folgende Bausteinstruktur verwendet:
+
+### Verwendete Funktionsbausteine (FBs)
+
+- **DigitalOutput_Q1**: Instanz des Typs logiBUS::io::DQ::logiBUS_QX.
+  - Parameter QI = TRUE
+  - Parameter Output = Output_Q1
+- **Schalter1_I1**: Instanz des Typs logiBUS::io::DI::logiBUS_IX.
+  - Parameter QI = TRUE
+  - Parameter Input = Input_I1
+- **Schalter1_TRIG**: Instanz des Typs iec61499::events::E_RF_TRIG.
+- **Schalter2_I2**: Instanz des Typs logiBUS::io::DI::logiBUS_IX.
+  - Parameter QI = TRUE
+  - Parameter Input = Input_I2
+- **Schalter2_TRIG**: Instanz des Typs iec61499::events::E_RF_TRIG.
+- **E_T_FF**: Instanz des Typs iec61499::events::E_T_FF.
+
+### Verbindungen
+
+**Ereignisverbindungen**
+
+- `Schalter1_I1.IND` → `Schalter1_TRIG.EI`
+- `Schalter1_TRIG.ER` → `E_T_FF.CLK`
+- `Schalter1_TRIG.EF` → `E_T_FF.CLK`
+- `Schalter2_I2.IND` → `Schalter2_TRIG.EI`
+- `Schalter2_TRIG.ER` → `E_T_FF.CLK`
+- `Schalter2_TRIG.EF` → `E_T_FF.CLK`
+- `E_T_FF.EO` → `DigitalOutput_Q1.REQ`
+
+**Datenverbindungen**
+
+- `Schalter1_I1.IN` → `Schalter1_TRIG.QI`
+- `Schalter2_I2.IN` → `Schalter2_TRIG.QI`
+- `E_T_FF.Q` → `DigitalOutput_Q1.OUT`
+
+-----
+
+## Ablauf und erwartetes Verhalten
+
+- Eingänge `I1` und `I2`: je `logiBUS_IX` mit `E_RF_TRIG` (steigende und fallende Flanke).
+- Alle Flanken beider Schalter gehen auf `CLK` desselben `E_T_FF`, mehrere Ereignisverbindungen auf `CLK` ohne `E_MERGE`.
+- Der Ausgang `Q` liegt an `DigitalOutput_Q1`.
+
+Hinweis: Die Übung ist gebaut, aber noch nicht in der IDE und nicht auf Hardware getestet. Die Beschreibung stammt aus der Subapplikation und ihrem Kommentar, das Verhalten ist als erwartet zu lesen.
+
+-----
+
+## Lernziele
+
+- Elektrisch braucht die Wechselschaltung zwei Wechselschalter und zwei Korrespondierende. In der Steuerung genügen zwei einfache Schalter und ein T-Flip-Flop.
+- Der Zustand steckt im Programm, nicht in der Schalterstellung. Deshalb verrät die Schalterstellung nicht, ob die Lampe an ist.
+- Mehrere Verbindungen auf einen Ereigniseingang sind erlaubt, wie in `Uebung_004a3`.
+
+## Siehe auch
+
+- [Uebung_004a](Uebung_004a.md): Vorbild mit einem Taster
+- [Uebung_004a3](Uebung_004a3.md): mehrere Verbindungen auf einen Ereigniseingang
+
+-----
+
+## Zusammenfassung
+
+Die Übung Uebung_004a_W1 demonstriert die modulare IEC 61499 Architektur in 4diac IDE.
