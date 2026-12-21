@@ -29,3 +29,21 @@ Here you will find the exercises for switches at the input. A switch stays in th
 - [Uebung_006_S8_AX](Uebung_006_S8_AX.md)
 - [Uebung_006_S9_AX](Uebung_006_S9_AX.md)
 - [Uebung_006_S10_AX](Uebung_006_S10_AX.md)
+
+## SR and T flip-flop
+
+- [Uebung_006a_S1_AX](Uebung_006a_S1_AX.md)
+- [Uebung_006a_S2_AX](Uebung_006a_S2_AX.md)
+- [Uebung_006a_S3_AX](Uebung_006a_S3_AX.md)
+- [Uebung_006a_S4_AX](Uebung_006a_S4_AX.md)
+- [Uebung_006a_S5_AX](Uebung_006a_S5_AX.md)
+- [Uebung_006a_S6_AX](Uebung_006a_S6_AX.md)
+- [Uebung_006a_S7_AX](Uebung_006a_S7_AX.md)
+- [Uebung_006a_S8_AX](Uebung_006a_S8_AX.md)
+
+## More switch exercises
+
+- [Uebung_004b3_S1_AX](Uebung_004b3_S1_AX.md)
+- [Uebung_007a1_S1_AX](Uebung_007a1_S1_AX.md)
+- [Uebung_080_S1_AX](Uebung_080_S1_AX.md)
+- [Uebung_061_S1_AX](Uebung_061_S1_AX.md)
